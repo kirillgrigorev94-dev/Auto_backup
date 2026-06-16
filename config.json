@@ -1,0 +1,6 @@
+{
+    "source_folder": "C:\\Reports\\Generated",
+    "backup_folder": "C:\\Reports\\Backup",
+    "file_patterns": ["*.xslx", "*.csv", "report_*"],
+    "move_files": false
+}
